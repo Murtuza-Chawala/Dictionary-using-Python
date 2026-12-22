@@ -1,8 +1,23 @@
-# Dictionary-using-Python
-A simple dictionary built using python having a nearest word matcher functionality in case a wrong word has been entered
+# Interactive Dictionary
 
-### A sample query
-![](Screenshot%20from%202019-09-22%2012-40-40.png)
+> Look up word definitions and suggest close matches for misspelled searches.
 
-### Incorrect data entered
-![](Screenshot%20from%202019-09-22%2012-43-43.png)
+**Category:** Application development  
+**Stack:** Python · Jupyter  
+**Status:** Historical learning project / prototype
+
+## What this project explores
+
+- Text lookup
+- Approximate matching
+- User interaction
+
+## Explore the implementation
+
+- [Simple Dictionary.ipynb](Simple%20Dictionary.ipynb)
+
+Open the notebook in GitHub to inspect the code and any saved outputs. To run locally, use Jupyter and install the imports required by the notebook. Older dependency versions may need adjustments.
+
+---
+
+[More projects by Murtuza Chawala](https://github.com/Murtuza-Chawala?tab=repositories)
